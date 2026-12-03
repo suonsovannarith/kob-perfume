@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K'ob Perfume — Product</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- HEADER: copied into every page. Only the "active" link changes. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-logo-main">K'OB</span>
+        <span class="brand-logo-sub">Perfume Atelier</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li><a class="nav-link" href="cart.html">Cart</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+          <span id="theme-icon">☾</span>
+        </button>
+        <a href="cart.html" class="icon-btn" aria-label="Open Shopping Bag">
+          <span>Bag</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="shop.html">Shop</a>
+          <span>/</span>
+          <span id="breadcrumb-current">Fragrance</span>
+        </nav>
+        <div id="product-detail"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">You May Also Like</span>
+          <h2>Complementary Scents</h2>
+        </div>
+        <div class="product-grid" id="related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: copied into every page -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-logo" style="margin-bottom:10px;" href="index.html">
+            <span class="brand-logo-main">K'OB</span>
+            <span class="brand-logo-sub">Perfume Atelier</span>
+          </a>
+          <p>Modern fragrance boutique delivering curated Eau de Parfum across Floral, Woody, Fresh, and Oriental families.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All Perfumes</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="contact.html">Contact Boutique</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Scent Families</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=Floral">Floral Collection</a></li>
+            <li><a href="shop.html?category=Woody">Woody Collection</a></li>
+            <li><a href="shop.html?category=Fresh">Fresh Collection</a></li>
+            <li><a href="shop.html?category=Oriental">Oriental Collection</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 K'ob Perfume. Built by Win Kunawadh, Chheav LeangHuot &amp; Suon Sovannarith.</p>
+       
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Order matters: data.js -> main.js -> this page's own script -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

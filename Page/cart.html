@@ -1,1 +1,156 @@
-fsfs
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K'ob Perfume — Shopping Bag</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- HEADER: copied into every page. Only the "active" link changes. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-logo-main">K'OB</span>
+        <span class="brand-logo-sub">Perfume Atelier</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="shop.html">Shop</a></li>
+          <li><a class="nav-link active" href="cart.html">Cart</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+          <span id="theme-icon">☾</span>
+        </button>
+        <a href="cart.html" class="icon-btn" aria-label="Open Shopping Bag">
+          <span>Bag</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Your Selection</span>
+        <h1>Shopping Bag</h1>
+        <p>Review your chosen bottles and sizes, then complete your simulated boutique checkout.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="empty-state hidden" id="empty-cart">
+          <h3>Your Shopping Bag is Empty</h3>
+          <p>Explore our Floral, Woody, Fresh, and Oriental perfumes to find your next signature scent.</p>
+          <a href="shop.html" class="btn btn-primary">Return to Shop</a>
+        </div>
+
+        <div class="cart-layout hidden" id="cart-content">
+          <div class="cart-list" id="cart-items"></div>
+          <aside class="order-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row"><span>Items (<span id="summary-count">0</span>)</span><span id="summary-subtotal">$0.00</span></div>
+            <div class="summary-row"><span>Boutique Delivery</span><span>Complimentary</span></div>
+            <div class="summary-total"><span>Total</span><span id="summary-total">$0.00</span></div>
+
+            <div class="checkout-divider">
+              <h3>Delivery Details</h3>
+              <form id="checkout-form" novalidate>
+                <div class="form-group">
+                  <label for="checkout-name">Recipient Full Name</label>
+                  <input type="text" id="checkout-name" class="form-control" placeholder="e.g., Sokha Dara" />
+                  <span class="error-message" id="checkout-name-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-email">Email for Receipt</label>
+                  <input type="email" id="checkout-email" class="form-control" placeholder="you@example.com" />
+                  <span class="error-message" id="checkout-email-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-address">Delivery Address</label>
+                  <input type="text" id="checkout-address" class="form-control" placeholder="Street, District, Phnom Penh" />
+                  <span class="error-message" id="checkout-address-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-note">Gift Note (Optional)</label>
+                  <input type="text" id="checkout-note" class="form-control" placeholder="Add a complimentary gift card message" />
+                </div>
+                <button type="submit" class="btn btn-gold btn-full">Complete Simulated Checkout</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+
+        <section class="receipt-card hidden" id="checkout-confirmation">
+          <span class="receipt-badge">✓ Order Confirmed (Simulated)</span>
+          <h2 style="font-size:1.95rem; margin-bottom:8px;">Thank You for Choosing K'ob Perfume</h2>
+          <p style="color:var(--text-secondary);">Your simulated order has been placed and your shopping bag has been cleared.</p>
+          <div id="receipt-details"></div>
+          <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: copied into every page -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-logo" style="margin-bottom:10px;" href="index.html">
+            <span class="brand-logo-main">K'OB</span>
+            <span class="brand-logo-sub">Perfume Atelier</span>
+          </a>
+          <p>Modern fragrance boutique delivering curated Eau de Parfum across Floral, Woody, Fresh, and Oriental families.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All Perfumes</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="contact.html">Contact Boutique</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Scent Families</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=Floral">Floral Collection</a></li>
+            <li><a href="shop.html?category=Woody">Woody Collection</a></li>
+            <li><a href="shop.html?category=Fresh">Fresh Collection</a></li>
+            <li><a href="shop.html?category=Oriental">Oriental Collection</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 K'ob Perfume. Built by Win Kunawadh, Chheav LeangHuot &amp; Suon Sovannarith.</p>
+        
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Order matters: data.js -> main.js -> this page's own script -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
